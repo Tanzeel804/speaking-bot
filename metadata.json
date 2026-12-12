@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Speaking AI",
+  "description": "AI-powered IELTS Speaking preparation platform with live examiner interviews, official 4-criteria band scoring, vocabulary and grammar training, and progress analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
